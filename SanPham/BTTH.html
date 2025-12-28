@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Đăng kí sinh viên mới</h1>
+    <form action="https:deptraidangcap.com" method="get">
+      <table>
+        <tbody>
+          <tr>
+            <td><label for="name">Họ và tên</label></td>
+            <td><input type="text" name="Name" id="name" /></td>
+          </tr>
+          <tr>
+            <td>Ngày sinh đầy đủ</td>
+            <td><input type="date" name="Date Of Birth" /></td>
+          </tr>
+          <tr>
+            <td>Tháng và năm nhập học:</td>
+            <td><input type="month" name="Enrol date" /></td>
+          </tr>
+          <tr>
+            <td>Thời gian học:</td>
+            <td><input type="time" name="Time" /></td>
+          </tr>
+          <tr>
+            <td>Giới tính:</td>
+            <td>
+              <label
+                ><input type="radio" name="Gender" value="Male" />Nam</label
+              >
+              <label
+                ><input type="radio" name="Gender" value="Female" />Nữ</label
+              >
+              <label
+                ><input type="radio" name="Gender" value="Other" />Khác</label
+              >
+            </td>
+          </tr>
+          <tr>
+            <td><label for="email">Email sinh viên:</label></td>
+            <td><input type="email" name="Student email" id="email" /></td>
+          </tr>
+          <tr>
+            <td><label for="password">Mật khẩu</label></td>
+            <td><input type="password" name="Password" id="password" /></td>
+          </tr>
+          <tr>
+            <td><label for="Goal">Mục tiêu học tập</label></td>
+            <td>
+              <textarea name="Goal" id="Goal" cols="27" rows="5"></textarea>
+            </td>
+          </tr>
+          <tr>
+            <td>Cơ sở</td>
+            <td>
+              <select name="Facility" id="facility">
+                <option>Hà Nội</option>
+                <option>Hồ Chí Minh</option>
+                <option>Thanh Hóa</option>
+                <option>Hải Phòng</option>
+                <option>Hải Dương</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>Ảnh thẻ sinh viên</td>
+            <td><input type="file" name="Image" accept="image/*" /></td>
+          </tr>
+          <tr>
+            <td>Môn học yêu thích</td>
+            <td>
+              <label
+                ><input
+                  type="checkbox"
+                  name="Favorite subjects"
+                  value="Math"
+                />Toán học</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  name="Favorite subjects"
+                  value="Coding"
+                />Lập trình</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  name="Favorite subjects"
+                  value="English"
+                />Tiếng Anh</label
+              >
+              <label
+                ><input
+                  type="checkbox"
+                  name="Favorite subjects"
+                  value="Physics"
+                />Vật lí</label
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>Tiến độ học tập</td>
+            <td>
+              <input
+                type="range"
+                name="Study progress"
+                min="1"
+                max="100"
+                value="65"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="year">Năm học thứ: </label></td>
+            <td>
+              <input
+                type="number"
+                name="Year"
+                id="year"
+                step="1"
+                min="1"
+                max="5"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="search">Tìm kiếm khóa học</label></td>
+            <td>
+              <input
+                type="search"
+                name="Course search"
+                id="search"
+                value="Khoa học máy tính"
+              />
+            </td>
+          </tr>
+          <tr>
+            <td>Màu yêu thích</td>
+            <td><input type="color" name="Favorite color" /></td>
+          </tr>
+        </tbody>
+      </table>
+      <button type="reset">Hủy</button>
+      <button type="reset">Làm mới</button>
+      <button type="submit">Gửi</button>
+    </form>
+  </body>
+</html>

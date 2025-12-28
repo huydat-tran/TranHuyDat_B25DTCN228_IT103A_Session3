@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="https:deptraidangcap.com" method="get">
+      <table>
+        <tr>
+          <td><label for="name">Họ và tên</label></td>
+          <td><input type="text" name="Name" id="name" /></td>
+        </tr>
+        <tr>
+          <td><label for="dob">Ngày sinh:</label></td>
+          <td><input type="date" name="Date Of Birth" id="dob" /></td>
+        </tr>
+        <tr>
+          <td>Giới tính:</td>
+          <td>
+            <label><input type="radio" name="Gender" value="Male" />Nam</label>
+            <label><input type="radio" name="Gender" value="Female" />Nữ</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="telephone">Số điện thoại:</label></td>
+          <td>
+            <input
+              type="tel"
+              name="Telephone"
+              id="telephone"
+              pattern="0(3|5|7|8|9)[0-9]{8}"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" name="Email" id="email" /></td>
+        </tr>
+        <tr>
+          <td><label for="address">Địa chỉ</label></td>
+          <td><textarea name="Address" id="address" cols="27"></textarea></td>
+        </tr>
+        <tr>
+          <td>Vai trò trong nhóm:</td>
+          <td>
+            <select name="Role">
+              <option>Thành viên</option>
+              <option>Nhân viên</option>
+              <option>Phó nhóm</option>
+              <option>Trưởng nhóm</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="hobbies">Sở thích</label></td>
+          <td><input type="text" name="Hobby" id="hobbies" /></td>
+        </tr>
+        <tr>
+          <td><label for="skills">Kỹ năng</label></td>
+          <td><textarea name="Skills" id="skills" cols="27"></textarea></td>
+        </tr>
+        <tr>
+          <td>Thời gian rảnh</td>
+          <td>
+            <label
+              ><input type="checkbox" name="Free times" value="morning" />
+              Sáng</label
+            >
+            <label
+              ><input type="checkbox" name="Free times" value="afternoon" />
+              Chiều</label
+            >
+            <label
+              ><input type="checkbox" name="Free times" value="night" />
+              Tối</label
+            >
+          </td>
+        </tr>
+        <tr>
+          <td><label for="reason">Lý do tham gia nhóm: </label></td>
+          <td><textarea name="Reason" id="reason" cols="27"></textarea></td>
+        </tr>
+        <tr>
+          <td>Màu yêu thích:</td>
+          <td><input type="color" name="Favorite color" /></td>
+        </tr>
+        <tr>
+          <td>Đăng kí nhận bản tin</td>
+          <td>
+            <label
+              ><input
+                type="checkbox"
+                name="Receive news"
+                value="Yes"
+              />Có</label
+            >
+          </td>
+        </tr>
+        <tr>
+          <td>Nhận thông báo qua</td>
+          <td>
+            <label
+              ><input
+                type="radio"
+                name="Receive notifications via "
+              />Email</label
+            >
+            <label
+              ><input
+                type="radio"
+                name="Receive notifications via "
+              />SMS</label
+            >
+          </td>
+        </tr>
+        <tr>
+          <td><button>Đăng kí thành viên</button></td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

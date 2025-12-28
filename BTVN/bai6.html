@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="https.deptraidangcap.com" method="get">
+      <table>
+        <tr>
+          <td><label for="name">Họ và tên</label></td>
+          <td><input type="text" name="Name" id="name" /></td>
+        </tr>
+        <tr>
+          <td><label for="dob">Ngày sinh:</label></td>
+          <td><input type="date" name="Date Of Birth" id="dob" /></td>
+        </tr>
+        <tr>
+          <td>Giới tính:</td>
+          <td>
+            <label><input type="radio" name="Gender" value="Male" />Nam</label>
+            <label><input type="radio" name="Gender" value="Female" />Nữ</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="cccd">Số căn cước công dân</label></td>
+          <td>
+            <input
+              type="text"
+              name="ID"
+              id="cccd"
+              pattern="(0-9){12}"
+              maxlength="12"
+              inputmode="numeric"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="ngaycap">Ngày cấp:</label></td>
+          <td><input type="date" name="Ngày cấp" id="ngaycap" /></td>
+        </tr>
+        <tr>
+          <td><label for="noicap">Nơi cấp:</label></td>
+          <td><input type="text" name="Nơi cấp" id="noicap" /></td>
+        </tr>
+        <tr>
+          <td><label for="telephone">Số điện thoại:</label></td>
+          <td>
+            <input
+              type="tel"
+              name="Telephone"
+              id="telephone"
+              pattern="0(3|5|7|8|9)[0-9]{8}"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" name="Email" id="email" /></td>
+        </tr>
+        <tr>
+          <td><label for="address">Địa chỉ</label></td>
+          <td><textarea name="Address" id="address" cols="27"></textarea></td>
+        </tr>
+        <tr>
+          <td><label for="tempaddress">Địa chỉ tạm chú</label></td>
+          <td>
+            <textarea
+              name="Temporary Address"
+              id="tempaddress"
+              cols="27"
+            ></textarea>
+          </td>
+        </tr>
+        <tr>
+          <td>Loại căn cước công dân:</td>
+          <td>
+            <label
+              ><input type="radio" name="ID type" value="New citizen ID" />Căn
+              cước công dân mới</label
+            >
+            <label
+              ><input type="radio" name="ID type" value="Old citizen ID" />Căn
+              cước công dân cũ</label
+            >
+          </td>
+        </tr>
+        <tr>
+          <td><label for="race">Dân tộc:</label></td>
+          <td><input type="text" name="Race" id="race" /></td>
+        </tr>
+        <tr>
+          <td><label for="religion">Tôn giáo:</label></td>
+          <td><input type="text" name="Religion" id="religion" /></td>
+        </tr>
+        <tr>
+          <td><label for="country">Quốc gia:</label></td>
+          <td>
+            <input type="text" name="Country" id="country" value="Việt Nam" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="parentsname">Họ tên cha/mẹ</label></td>
+          <td><input type="text" name="Parent's name" id="parentsname" /></td>
+        </tr>
+        <tr>
+          <td><label for="parentsid">Số CMND/CCCD của cha/mẹ</label></td>
+          <td>
+            <input
+              type="text"
+              name="Parent's ID"
+              id="parentsid"
+              pattern="(0-9){12}"
+              maxlength="12"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Chọn tỉnh thành phố:</td>
+          <td>
+            <select name="City">
+              <option>Chọn Tỉnh/Thành phố</option>
+              <option>Hà Nội</option>
+              <option>TP.HCM</option>
+              <option>Thanh Hóa</option>
+              <option>Hải Phòng</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><button>Gửi thông tin</button></td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Form đặt mua tài liệu lập trình</h1>
+    <form action="http:deptraidangcap.com" method="get">
+      <label>Chọn tài liệu: </label>
+      <select name="Product">
+        <option value="HTML & CSS">Tài liệu môn HTML&CSS</option>
+        <option value="JavaScript">Tài liệu môn JavaScript</option>
+      </select>
+      <br />
+      <br />
+      <label for="quantity">Số lượng: </label>
+      <input
+        type="number"
+        name="quantity"
+        id="quantity"
+        min="1"
+        max="20"
+        step="1"
+      />
+      <br />
+      <br />
+      <label>Ghi chú</label>
+      <textarea name="Comment" id="comment" rows="5"></textarea>
+      <br />
+      <br />
+      <label>Địa chỉ giao hàng</label>
+      <textarea name="Address" id="Address" rows="5"></textarea>
+      <br />
+      <br />
+      <button>Đặt mua</button>
+    </form>
+  </body>
+</html>
